@@ -1,3 +1,3 @@
 Welcome to the CompilerMaker wiki!
 
-[Classmaker](100_Contents)
+[ClassMaker](100_Contents)
