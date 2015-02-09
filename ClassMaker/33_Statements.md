@@ -259,7 +259,6 @@ _Switch_
     public Labelled Switch(Type switchType) throws ClassMakerException;
     public void Case(int key) throws ClassMakerException;
     public void Break() throws ClassMakerException
-    public void Break(String label) throws ClassMakerException
     public void Default() throws ClassMakerException;
     public void EndSwitch() throws ClassMakerException;
 </pre>

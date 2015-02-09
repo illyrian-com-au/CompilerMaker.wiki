@@ -89,7 +89,7 @@ _Java 1.5 and beyond_
 The features of Java 1.5 and beyond are not supported. 
 This is not a design limitation, but the line had to be drawn somewhere.
 
-Java 1.4 supports a rich and well rounded set of langauge features. 
+Java 1.4 supports a rich and well rounded set of language features. 
 It was used for a long time and was widely adopted.
 
 Only supporting Java 1.4 features in the first release of ClassMaker makes sense.

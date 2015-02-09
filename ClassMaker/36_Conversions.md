@@ -61,7 +61,7 @@ Assignment Conversion involves:
  * converting an automatic <code>StringBuffer</code> to a <code>String</code>.
 
 Conversions to long, float or double require byte-code to be generated, as does conversion to a String.
-Conversion of concatenated <code>String</code>s to a <code>StringBuffer</code> is done by  by delegating to the 
+Conversion of concatenated <code>String</code>s to a <code>StringBuffer</code> is done by delegating to the 
 String Conversion strategy (See below).
 
 The specific rules for this conversion are detailed in the <code>AssignmentConversion</code> class.

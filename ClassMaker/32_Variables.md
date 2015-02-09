@@ -40,7 +40,7 @@ The methods are overloaded to handle local variables, member variables and stati
 </pre></td></tr>
 </table>
 
-_Formal variables_
+_Formal parameters_
 
 <code>ClassMaker</code> uses the same methods to declare and access formal parameters.
 

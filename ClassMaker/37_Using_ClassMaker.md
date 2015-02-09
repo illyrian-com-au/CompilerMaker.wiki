@@ -44,8 +44,8 @@ The following methods are used to load a generated class and create an instance 
 </pre>
 
 
-Classes are easiest to instantiate if they have a default parameterless constructor.
-A default constructor is provided automatically by <code>ClassMaker</code>.
+Classes are easiest to instantiate if they have a parameterless constructor.
+A default constructor is automatically provided by <code>ClassMaker</code> if one is not explicitly specified.
 
 <pre>
     public interface Unary
@@ -196,7 +196,7 @@ ClassMaker provides the following methods to support the generation of customise
 
 A shared <code>ExceptionFactory</code> is available from the <code>ClassMakerFactory</code>.
 
-The <code>createException</code> method of ( <code>ExceptionFactory</code> 
+The <code>createException</code> method of <code>ExceptionFactory</code> 
 looks up the key in a <code>ResourceBundle</code> and then
 substitutes values from the given array of <code>String</code>s. 
 The default properties file is called <code>au/com/illyrian/ExceptionMessages.properties</code>,
@@ -225,6 +225,14 @@ to delete a class file that exists on disk already.
     public File saveClass(File classesDir) throws IOException
     public void deleteClass(File classesDir) throws IOException
 </pre>
+
+The first method saves the class in the directory implied by the package name,
+so a class called <code>au.com.illyrian.Test</code> will be saved as <code>Test.class</code> in the
+<code>au/com/illyrian/</code> directory relative to <code>classesDir</code>.
+Which is exactly as one would expect.
+
+The latter method has been provided primarily to help test the first method.
+It may be of use elsewhere.
 
 This code saves the !SquareTest class onto the classpath. The class is then loaded 
 using the shared !ClassLoader. Finally the class file is deleted from the classpath. 
