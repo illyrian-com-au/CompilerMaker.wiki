@@ -65,7 +65,18 @@ Generating classes
   Two pass code generation
 
 ClassMaker classes in the debugger
-    Source code and line numbers
-    Scoped variables
-    Stepping through generating source code
+  Source code and line numbers
+  Scoped variables
+  Stepping through generating source code
 
+Classfile
+  Where it came from
+  How it works
+  Outputting assembly language
+  Possible optimisations
+
+TreeMaker
+  Code Generation
+  Abstract Syntax Trees
+  AST Factories
+  AST Visitors
