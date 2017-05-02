@@ -1,4 +1,4 @@
-[Home]
+[Home](../Home)
 
 ----
 
@@ -9,7 +9,7 @@ The following is an example of code that will generate a class using ClassMaker,
 
 <table width="100%" border="1">
 <tr><td width="50%" >Java code</td><td>ClassMaker code</td></tr>
-<tr><td><pre>
+<tr><td>```
 public interface Unary
 {
     int unary(int a);
@@ -30,7 +30,7 @@ public class Factorial
     return x;
   }
 }
-</pre></td><td><pre>
+```</td><td>```
 public class FactorialMaker extends ClassMakerBase
 {
   public void code()
@@ -51,7 +51,7 @@ public class FactorialMaker extends ClassMakerBase
     End();
   }
 }
-</pre></td></tr>
+```</td></tr>
 </table>
 
 The relationship is obvious and quite similar, apart from the change of notation from infix to prefix.
@@ -72,7 +72,7 @@ To create an instance from ClassMaker ...
 </tr>
 <tr>
 <td width="50%" valign="bottom">
-<pre>
+```
 Unary exec = (Unary)new Factorial();
 
 
@@ -81,10 +81,9 @@ assertEquals("factorial(1)", 1, exec.unary(1));
 assertEquals("factorial(2)", 2, exec.unary(2));
 assertEquals("factorial(3)", 6, exec.unary(3));
 assertEquals("factorial(4)", 24, exec.unary(4));
-</pre>
-</td>
-<td valign="bottom">
-<pre>
+```
+</td><td valign="bottom">
+```
 ClassMaker maker = new FactorialMaker();
 Class myClass = maker.defineClass();
 Unary exec = (Unary)myClass.newInstance();
@@ -93,7 +92,7 @@ assertEquals("factorial(1)", 1, exec.unary(1));
 assertEquals("factorial(2)", 2, exec.unary(2));
 assertEquals("factorial(3)", 6, exec.unary(3));
 assertEquals("factorial(4)", 24, exec.unary(4));
-</pre>
+```
 </td>
 </tr>
 </table>
@@ -153,5 +152,5 @@ Donald Strong, Melbourne, Australia.
 
 ----
 
-[Home]
+[Home](../Home)
 

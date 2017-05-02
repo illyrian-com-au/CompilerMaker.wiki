@@ -40,7 +40,7 @@ The following methods are used to load a generated class and create an instance 
     public Class defineClass();
     &nbsp;
     // java.lang.Class
-    public Class newInstance() throws InstantiationException, IllegalAccessException;
+    public Object newInstance() throws InstantiationException, IllegalAccessException;
 </pre>
 
 
