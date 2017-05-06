@@ -1,4 +1,4 @@
-[Home](../Home.md)
+[Home](..)
 
 ----
 
@@ -152,5 +152,5 @@ Donald Strong, Melbourne, Australia.
 
 ----
 
-[Home](../Home.md)
+[Home](..)
 
